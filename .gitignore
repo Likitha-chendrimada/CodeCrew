@@ -1,0 +1,5 @@
+*.zip
+3lc-env/
+__pycache__/
+*.pth
+data/
